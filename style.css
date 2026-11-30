@@ -916,7 +916,7 @@ body {
 
 
 .services-grid {
-    row-gap: 20px;
+    row-gap: 100px;
 }
 
 #services {
